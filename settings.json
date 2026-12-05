@@ -31,7 +31,6 @@
     "git:github.com/The-Terrans/pi-loop",
     "npm:pi-copy-code",
     "git:github.com/The-Terrans/pi-cli-bridge",
-    "npm:pi-copy-code",
     "npm:pi-claude-bridge"
   ],
   "theme": "dark"
