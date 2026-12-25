@@ -1,14 +1,9 @@
 {
   "lastChangelogVersion": "1.7.0",
-  "defaultProvider": "claude-bridge",
-  "defaultModel": "claude-opus-5-5",
+  "defaultProvider": "",
+  "defaultModel": "",
   "defaultThinkingLevel": "high",
   "enabledModels": [
-    "claude-bridge/claude-opus-5-5",
-    "opencode-go/claude-haiku-5-5",
-    "openrouter/deepseek/deepseek-v4.1-flash-1017",
-    "openrouter/meta/muse-ember",
-    "openrouter-deepseek/deepseek/deepseek-v4.1-flash-1017"
   ],
   "editorPaddingX": 0,
   "hideThinkingBlock": true,
@@ -31,8 +26,10 @@
     "git:github.com/The-Terrans/pi-loop",
     "npm:pi-copy-code",
     "git:github.com/The-Terrans/pi-cli-bridge",
-    "npm:pi-claude-bridge",
     "npm:@tintinweb/pi-subagents"
   ],
-  "theme": "dark"
+  "theme": "dark",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:@tintinweb/pi-subagents\",\"scope\":\"user\"}": "0.27.0"
+  }
 }
